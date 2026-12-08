@@ -507,13 +507,13 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
         함께 모아 오래 간직하고 싶습니다.
       </p>
       <ol class="steps">
-        <li><span>아래 <b>공유 앨범 열기</b>를 눌러주세요.</span></li>
-        <li><span>폴더에서 <b>+ 새로 만들기 → 파일 업로드</b>를 누르고 사진과 영상을 골라주세요. 휴대폰은 오른쪽 아래 <b>+</b> 버튼을 누르면 돼요.</span></li>
-        <li><span>파일 이름에 성함을 남겨주시면 감사 인사를 꼭 전할게요.</span></li>
+        <li><span>아래 <b>사진 올리기</b>를 눌러주세요.</span></li>
+        <li><span>열린 화면에서 <b>파일 추가</b>를 눌러 사진과 영상을 고르고, 이름을 적은 뒤 <b>업로드</b>를 눌러주세요. 가입이나 로그인은 필요 없어요.</span></li>
+        <li><span>남겨주신 성함을 보고 감사 인사를 꼭 전할게요.</span></li>
       </ol>
       <div class="gp-cta">
-        <a class="btn solid" id="albumLink" href="#" target="_blank" rel="noopener" aria-disabled="true">공유 앨범 열기</a>
-        <p class="gp-status" id="albumStatus">구글 드라이브 폴더로 연결돼요</p>
+        <a class="btn solid" id="albumLink" href="#" target="_blank" rel="noopener" aria-disabled="true">사진 올리기</a>
+        <p class="gp-status" id="albumStatus">드롭박스 업로드 화면으로 연결돼요</p>
       </div>
     </section>
 
@@ -549,7 +549,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   /* ---- 이 값들만 바꾸면 돼요 ---- */
   const WEDDING = new Date(2027, 2, 1, 12, 10, 0); // 2027-03-01 12:10
   const VENUE_QUERY = "라마다 신도림 호텔";
-  const ALBUM_URL = "https://drive.google.com/drive/folders/12m_jbjkabR5K9i1vagLgPxYd0YVxsdbs?usp=drive_link"; // 공유 앨범(구글 드라이브·포토 등) 링크
+  const ALBUM_URL = "https://www.dropbox.com/request/oolcz40o4vdlkq4rc41l"; // 공유 앨범(드롭박스) 링크
   /* -------------------------------- */
   const $ = (id) => document.getElementById(id);
 
@@ -570,7 +570,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
 
   // Album link
   const album = $("albumLink");
-  if (ALBUM_URL) { album.href = ALBUM_URL; album.removeAttribute("aria-disabled"); $("albumStatus").textContent = "구글 드라이브 폴더로 연결돼요"; }
+  if (ALBUM_URL) { album.href = ALBUM_URL; album.removeAttribute("aria-disabled"); $("albumStatus").textContent = "드롭박스 업로드 화면으로 연결돼요"; }
   else album.addEventListener("click", (e) => { e.preventDefault(); toast("공유 앨범은 곧 열려요"); });
 
   // Toast + copy
