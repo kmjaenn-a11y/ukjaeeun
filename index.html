@@ -272,11 +272,10 @@ img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
 .gp-stack .gp-frame.one { transform: translateX(-70%) rotate(-6deg); }
 .gp-lead { font-size: 15px; line-height: 2; }
 .steps { margin: 34px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; text-align: left; counter-reset: s; }
-.steps li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; font-size: 14px; line-height: 1.75; }
+.steps li { display: grid; grid-template-columns: 18px 1fr; gap: 6px; align-items: start; font-size: 14px; line-height: 1.75; }
 .steps li::before {
-  counter-increment: s; content: counter(s);
-  width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid var(--gold);
-  border-radius: 50%; font-family: var(--f-latin); font-size: 15px; color: var(--gold);
+  counter-increment: s; content: counter(s) ".";
+  font-weight: 700; color: var(--gold); text-align: left;
 }
 .gp-cta { margin-top: 34px; display: grid; gap: 10px; justify-items: center; }
 .gp-cta .btn { min-width: 240px; padding-block: 13px; }
